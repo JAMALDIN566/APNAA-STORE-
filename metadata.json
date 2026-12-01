@@ -1,0 +1,6 @@
+{
+  "name": "NOVA — Modern Lifestyle & Tech Storefront",
+  "description": "A futuristic, conversion-focused multi-category ecommerce storefront featuring curated electronics, fashion, home living, accessories, and everyday gadgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
